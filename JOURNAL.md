@@ -10,3 +10,10 @@ i researched more about the schematic and the components i'll need like resistor
 ![images](images/buzzer.png)
 ![images](images/xiao.png)
 **total time spent: 4.0 hours**
+
+## Entry 3: December 27
+nothing much today. i completed all the routings and placements in the pcb. i had to use the calculator to get decimal perfect numbers so i dont mess up the pcb. i put the buzzers in a circle in b/w with all other components alternating between the front and back layer to manage routing. i also used 0.4,0.6 and 0.8mm traces to use for high voltage and data traces. i also came up with name and silkscreen ideas and some backstory(its crazy trust me). so the story is that the top pcb is an alien ship and bottom is earth and the alien ship is picking up stuff from earth. since aliens are related to area 51 and our buzzers use 40khz waves i named this area 40. seems great right?
+<img width="617" height="602" alt="image" src="https://github.com/user-attachments/assets/02a50e4e-3657-448f-a7f7-e67738abfd3b" />
+![images](images/frontPCB.png)
+![images](images/bottomPCB.png)
+**total time spent: 3.5 hours**
